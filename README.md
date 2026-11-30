@@ -1,4 +1,4 @@
-Online Dating(Find your perfect match)
+Dating Platform(Find your perfect match)
 
 
 Introduction:
