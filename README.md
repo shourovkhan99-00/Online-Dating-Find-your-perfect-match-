@@ -79,4 +79,4 @@ Conclusion:
 
 So,  by  using  structure  functions ,  loops ,  conditional  statement ,
 files, functions ,  arrays , strings  we  can  easily  find  a  perfect match
-for  a girl and  a boy
+for  a girl and  a boy.
