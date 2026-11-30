@@ -73,7 +73,9 @@ to  add  a  new  boy  information. But  if  user  choice  case  2
 then  we  call  the “ search_delete_girl”  function  so  that  user
 can  search  a  girl  and  delete  the  girl  and  also  called  “add_new
 _girl”  function  to  add  a  new  boy  information.
+
 Conclusion:
+
 So,  by  using  structure  functions ,  loops ,  conditional  statement ,
 files, functions ,  arrays , strings  we  can  easily  find  a  perfect match
 for  a girl and  a boy
